@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitLife Coach</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #000, #0f0);
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    .btn {
+      background: #0f0;
+      color: #000;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 1rem;
+      display: inline-block;
+    }
+
+    section {
+      padding: 3rem 2rem;
+    }
+
+    .about, .benefits, .testimonials, .cta {
+      background-color: #111;
+      margin: 2rem 0;
+      border-left: 5px solid #0f0;
+    }
+
+    h2 {
+      color: #0f0;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li::before {
+      content: "• ";
+      color: #0f0;
+      font-weight: bold;
+    }
+
+    blockquote {
+      font-style: italic;
+      background: #222;
+      padding: 1rem;
+      border-left: 4px solid #0f0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Transform Your Body, Transform Your Life</h1>
+      <p>Join the thousands of professionals getting fit with Coach Max.</p>
+      <a href="#cta" class="btn">Get Started Today</a>
+    </div>
+  </header>
+
+  <section class="about">
+    <div class="container">
+      <h2>About Coach Max</h2>
+      <p>Max is a certified personal trainer helping busy adults build sustainable fitness habits through quick, effective routines.</p>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <div class="container">
+      <h2>Why FitLife?</h2>
+      <ul>
+        <li>✔ Quick 30-minute workouts</li>
+        <li>✔ Personalized plans</li>
+        <li>✔ Flexible scheduling</li>
+        <li>✔ Ongoing motivation</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <h2>What Clients Say</h2>
+      <blockquote>
+        “I lost 15kg while working full-time! Max’s system is perfect for busy lives.” — Sarah, Lagos
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="cta" class="cta">
+    <div class="container">
+      <h2>Ready to Get Fit?</h2>
+      <a href="#" class="btn">Book Your Free Consultation</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 FitLife Coach. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
